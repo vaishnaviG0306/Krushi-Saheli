@@ -1,0 +1,19 @@
+
+package com.krushisaheli.notification.entity;
+
+public enum NotificationType {
+
+    APPLICATION_RECEIVED,
+    APPLICATION_ACCEPTED,
+    APPLICATION_REJECTED,
+    APPLICATION_WITHDRAWN,
+
+    ATTENDANCE_MARKED,
+
+    EMPLOYMENT_COMPLETED,
+
+    PAYMENT_CREATED,
+    PAYMENT_PAID,
+
+    GENERAL
+}

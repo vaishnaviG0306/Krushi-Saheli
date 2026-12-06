@@ -1,0 +1,52 @@
+
+# Maven
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Java build output
+**/target/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Local configuration and secrets
+src/main/resources/application.properties
+src/main/resources/application-local.properties
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Logs and generated files
+logs/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
